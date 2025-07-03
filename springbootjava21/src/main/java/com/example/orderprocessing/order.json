@@ -1,0 +1,12 @@
+{
+  "customerId": "customer-123",
+  "items": [
+    {
+      "productId": "prod-1",
+      "productName": "Laptop",
+      "quantity": 1,
+      "price": 999.99
+    }
+  ],
+  "totalAmount": 999.99
+}

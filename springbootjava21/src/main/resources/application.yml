@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: order-processing-system
+  
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: orderdb
+      username: admin
+      password: ${MONGO_PASSWORD}
+      authentication-database: admin
+  
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: admin
+    password: ${RABBITMQ_PASSWORD}
+    virtual-host: /
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.example.orderprocessing: DEBUG
+    org.springframework.amqp: DEBUG
